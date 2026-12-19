@@ -2,6 +2,20 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.3.1
+
+- 修复 · 部分弹窗操作后手柄可能失去响应的问题。
+- 修复 · 手柄断线重连后可能丢失手动选择模式的问题。
+- 优化 · 配置文件备份与异常恢复机制。
+- 优化 · 首次使用引导及运行环境管理。
+- 优化 · 提升程序整体稳定性。
+
+- Fixed · The controller could stop responding after certain dialog interactions.
+- Fixed · Reconnecting the controller could reset the manually selected mode.
+- Improved · Settings backup and error recovery.
+- Improved · First-run setup and runtime management.
+- Improved · Overall application stability.
+
 ## v2.3.0
 
 - 优化 · 统一弹窗、滚动条和托盘菜单的深浅主题
