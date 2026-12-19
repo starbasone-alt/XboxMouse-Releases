@@ -2,6 +2,16 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.3.0
+
+- 优化 · 统一弹窗、滚动条和托盘菜单的深浅主题
+- 优化 · 调整下拉列表、复选框、滑块和快捷键编辑界面
+- 修复 · 避免关机或重启时出现应用程序初始化错误
+
+- Improved · Consistent light and dark dialogs, scrollbars and tray menus
+- Improved · Refined dropdowns, checkboxes, sliders and shortcut editor
+- Fixed · Prevent helper startup errors during shutdown and restart
+
 ## v2.2.3
 
 - 修复 · 游戏退出后可能无法自动恢复电脑模式的问题
