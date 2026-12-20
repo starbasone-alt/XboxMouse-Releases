@@ -4,6 +4,10 @@ Xbox 手柄桌面控制工具 · 支持 Windows 10 及以上版本
 
 [下载最新正式版 · Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+**2.3.x 最终版 · Final 2.3.x release**
+
+[2.3.7 长期保留版 / Release archive](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7) · [下载 2.3.7 完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.3.7/XboxMouse-2.3.7.zip)
+
 当前提供 x64 版本。安装驱动需要系统内部版本 19045 或更高，以及 .NET Framework 4.8。
 
 下载完整包 **XboxMouse-版本号.zip**，解压到可写目录后打开 XboxMouse 文件夹中的 XboxMouse.exe。在「设备管理」中按需安装驱动。

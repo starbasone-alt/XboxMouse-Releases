@@ -2,6 +2,17 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.3.7
+
+[2.3.x 最终版，长期保留 / Final 2.3.x release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7)
+
+- 新增 · 支持多线程下载及实时速度显示，提升更新效率。
+- 优化 · 加强配置文件安全保护及异常恢复能力。
+- 优化 · 自动清理历史更新残留文件。
+- New · Parallel update downloads with a live speed indicator.
+- Improved · Settings integrity checks and automatic recovery.
+- Improved · Automatic cleanup of leftover update files.
+
 ## v2.3.6
 
 - 新增 · 可选择自动更新正式版，游戏中推迟重启。
