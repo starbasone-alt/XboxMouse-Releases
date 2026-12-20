@@ -20,8 +20,6 @@
 
 Existing installations can stay in place. First-time setup may require internet access and Windows administrator approval. If you installed the new compact components, remove them from 2.4.1 before reverting to 2.4.0 or earlier.
 
-[2.3.7 长期保留版 / 2.3.x archive](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7)
-
 ## v2.4.0
 
 [下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.0/XboxMouse-2.4.0.zip)
@@ -40,11 +38,9 @@ Existing installations can stay in place. First-time setup may require internet 
 
 Trigger enhancement is off by default. Enable it before starting Steam and your game. It uses grip rumble and may change native trigger feedback.
 
-[2.3.7 长期保留版 / 2.3.x archive](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7)
-
 ## v2.3.7
 
-[2.3.x 最终版，长期保留 / Final 2.3.x release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7)
+[版本记录 / Release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7)
 
 - 新增 · 支持多线程下载及实时速度显示，提升更新效率。
 - 优化 · 加强配置文件安全保护及异常恢复能力。
