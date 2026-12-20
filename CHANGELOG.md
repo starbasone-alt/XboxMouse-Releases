@@ -2,6 +2,26 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.4.1
+
+[下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.1/XboxMouse-2.4.1.zip)
+
+- 新增 · 在控制中心直接开关智能切换、扳机震动和低电量提醒。
+- 优化 · 多路并发下载，慢速分片自动切换线路并续传，重连时进度和速度显示更稳定。
+- 优化 · 精简运行环境，主程序较 2.4.0 缩小约 61%。安装时自动检测并按需补齐运行库。
+- 修复 · Beta 升级至同版或更高正式版时可直接点击「立即更新」。
+
+已有环境可继续使用，无需卸载重装。首次安装时如缺少运行库，可能需要联网并确认 Windows 管理员授权。使用新版精简环境后，如需退回 2.4.0 或更早版本，请先用 2.4.1 卸载环境。
+
+- New · Toggle smart switching, trigger vibration and low battery alerts in Control Center.
+- Improved · Parallel downloads resume slow chunks on another route and show steadier progress and speed after reconnecting.
+- Improved · The executable is about 61% smaller than in 2.4.0. Setup checks for and installs missing runtime libraries.
+- Fixed · Beta users can select Update now for a matching or newer stable release.
+
+Existing installations can stay in place. First-time setup may require internet access and Windows administrator approval. If you installed the new compact components, remove them from 2.4.1 before reverting to 2.4.0 or earlier.
+
+[2.3.7 长期保留版 / 2.3.x archive](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7)
+
 ## v2.4.0
 
 [下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.0/XboxMouse-2.4.0.zip)
