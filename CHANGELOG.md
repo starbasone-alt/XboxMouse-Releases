@@ -2,6 +2,13 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.4.2
+
+[下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.2/XboxMouse-2.4.2.zip)
+
+- 优化 · 提高稳定性。
+- Improved stability.
+
 ## v2.4.1
 
 [下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.1/XboxMouse-2.4.1.zip)
