@@ -2,6 +2,12 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.3.4
+
+- 新增 · 在线更新显示下载进度和校验状态，安装前可取消更新。
+
+- New · Track download progress and verification, and cancel before installation starts.
+
 ## v2.3.3
 
 - 修复 · 无线手柄重新开机后可能持续显示电量暂不可用的问题。
