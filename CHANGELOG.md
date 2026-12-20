@@ -2,6 +2,14 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.3.2
+
+- 修复 · 手柄已连接时，连接方式和电量偶尔显示为空。
+- 新增 · 低电量悬浮提醒，可在首次引导中开启或关闭，在「常规设置」中调整间隔。
+
+- Fixed · Connection and battery details could be blank while connected.
+- New · Choose low battery alerts during setup and adjust the interval in General settings.
+
 ## v2.3.1
 
 - 修复 · 部分弹窗操作后手柄可能失去响应的问题。
