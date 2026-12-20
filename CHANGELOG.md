@@ -2,6 +2,26 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.4.0
+
+[下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.0/XboxMouse-2.4.0.zip)
+
+- 新增 · 支持多手柄，主手柄可控制电脑，其他手柄可继续游戏。
+- 新增 · 可为全部或指定游戏开启扳机震动增强。
+- 优化 · 智能切换与扳机震动集中在游戏设置，模式切换使用双色悬浮提示。
+- 优化 · 下载更新时可暂停、恢复或取消，自动重启会等待所有手柄空闲。
+
+扳机增强默认关闭。请在启动游戏和 Steam 前开启。增强根据游戏的握把震动生成扳机效果，可能改变游戏原有的扳机反馈。
+
+- New · Choose one controller for PC control while others keep playing.
+- New · Enable trigger vibration for all or selected games.
+- Improved · Manage switching and vibration in Game settings. Color-coded alerts show the active mode.
+- Improved · Pause, resume or cancel downloads. Automatic restarts wait for all controllers to be idle.
+
+Trigger enhancement is off by default. Enable it before starting Steam and your game. It uses grip rumble and may change native trigger feedback.
+
+[2.3.7 长期保留版 / 2.3.x archive](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7)
+
 ## v2.3.7
 
 [2.3.x 最终版，长期保留 / Final 2.3.x release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/tag/v2.3.7)
