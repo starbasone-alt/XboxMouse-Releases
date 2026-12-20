@@ -2,6 +2,15 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.3.6
+
+- 新增 · 可选择自动更新正式版，游戏中推迟重启。
+- 新增 · 手动检查可试用 Beta 测试版，安装前提示风险。
+- 新增 · 可从「关于与更新」前往 GitHub 反馈问题。
+- New · Optional automatic stable updates defer restarts during gameplay.
+- New · Check manually to try Beta releases after reviewing the risks.
+- New · Open GitHub feedback from About & updates.
+
 ## v2.3.4
 
 - 新增 · 在线更新显示下载进度和校验状态，安装前可取消更新。
