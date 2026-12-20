@@ -2,6 +2,14 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.3.3
+
+- 修复 · 无线手柄重新开机后可能持续显示电量暂不可用的问题。
+- 优化 · 蓝牙手柄显示电量百分比，剩余 20% 及以下时提醒。无线接收器保留四档显示。
+
+- Fixed · Battery status could remain unavailable after reconnecting a wireless controller.
+- Improved · Bluetooth shows a percentage and alerts at 20% or below. Wireless adapters keep four battery levels.
+
 ## v2.3.2
 
 - 修复 · 手柄已连接时，连接方式和电量偶尔显示为空。
