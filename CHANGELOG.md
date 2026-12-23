@@ -2,6 +2,20 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.4.3
+
+[下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.3/XboxMouse-2.4.3.zip)
+
+- 新增 · 「手柄设置」页面：支持按手柄 1–4 独立设置 A/B/X/Y 按键映射，下拉修改先存为草稿，点击「保存」后才对该手柄生效，重复目标会提示冲突并禁止保存；任意手柄使用非默认映射时自动启用虚拟手柄转发（每个手柄独立线程、1 毫秒轮询），电脑模式操作、游戏输入和「控制中心」手柄图按各自映射同步更新；点击「震动测试」后临时切换到游戏模式，依次测试握把和扳机震动并在手柄图上显示震动位置，完成后自动恢复原模式。原「手柄设置」更名为「快捷键设置」。
+- 新增 · 「关于与更新」增加「GitHub 更新」入口，无法自动更新时可前往 GitHub 下载最新版。
+- 优化 · 绿色焦点框固定在当前左侧菜单，页面内控件不再单独描边，切换页面和关闭弹窗后自动恢复焦点。
+- 优化 · 滑块、下拉框等控件不再抢占焦点，手柄和键盘导航更稳定。
+
+- New · Added per-controller button mapping for controllers 1–4 on the Controller settings page. Changes stay as drafts until Save, apply only to the selected controller, and conflicting targets are blocked. Non-default mapping enables virtual controller forwarding automatically with one thread per controller and 1 ms polling, so PC mode, game input and the controller diagram in Control center use each controller's mapping. Rumble test switches temporarily to game mode, tests grips and triggers in turn with the source shown on the diagram, then restores the previous mode. The previous Controller tab is now Shortcuts.
+- New · Added a GitHub update button in About & updates so you can download the latest release from GitHub when automatic updates are unavailable.
+- Improved · The green focus ring now stays on the selected sidebar menu instead of drawing on page controls, and focus is restored after switching pages or closing dialogs.
+- Improved · Sliders and dropdowns no longer take focus from outer controls, for steadier controller and keyboard navigation.
+
 ## v2.4.2
 
 [下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.2/XboxMouse-2.4.2.zip)
