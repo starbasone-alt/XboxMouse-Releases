@@ -2,6 +2,16 @@
 
 [下载最新正式版 / Latest release](https://github.com/starbasone-alt/XboxMouse-Releases/releases/latest)
 
+## v2.4.4
+
+[下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.4/XboxMouse-2.4.4.zip)
+
+- 修复 · 更新日志分类标签在条目内容较长时被纵向拉伸的问题。
+- 优化 · 「手柄设置」的当前手柄下拉框只列出实际已连接的手柄，与控制中心逻辑一致；没有手柄连接时隐藏选择器并禁用映射编辑。
+
+- Fixed · Update history category badges no longer stretch vertically when an entry wraps onto multiple lines.
+- Improved · The controller selector on the Controller settings page now lists only connected controllers, matching Control center; the selector is hidden and mapping controls are disabled when no controller is connected.
+
 ## v2.4.3
 
 [下载完整包 / Full package](https://github.com/starbasone-alt/XboxMouse-Releases/releases/download/v2.4.3/XboxMouse-2.4.3.zip)
